@@ -1,0 +1,20 @@
+{
+  "name": "drf_extensions",
+  "package": "drf-extensions",
+  "version": "1.0.0",
+  "title": "مكتبة drf_extensions — مكتبة rest_framework_extensions للغة APL للغة APL",
+  "description": "مكتبة rest_framework_extensions للغة APL. كلمات عربية للغة APL تلف حزمة rest_framework_extensions.",
+  "entry": "drf_extensions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "drf-extensions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "drf_extensions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-drf_extensions"
+}
