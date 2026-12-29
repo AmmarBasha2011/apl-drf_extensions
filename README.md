@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة drf_extensions للغة APL
 
 مكتبة rest_framework_extensions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rest_framework_extensions`.
